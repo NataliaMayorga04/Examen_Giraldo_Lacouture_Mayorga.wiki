@@ -1,0 +1,1 @@
+Nombre, atributo [Entrada, salida, relay interno, tiempo, contador], tipo y descripción
