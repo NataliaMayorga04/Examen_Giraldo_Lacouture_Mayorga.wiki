@@ -1,6 +1,11 @@
 1. Planteamiento del proceso
 
+Explicación dibujo
+
+
 2. Variables 
+
+Tabla excel
 
 3. Diseño del proceso 
 
