@@ -1,5 +1,5 @@
-Mia: 
+Mia: Simulación, Codesys, Construcción
 
-Juli: 
+Juli: OpenPLC, Construcción
 
-Nata:
+Nata: Lógica, Codesys, Construcción
