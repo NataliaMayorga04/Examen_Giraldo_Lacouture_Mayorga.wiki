@@ -60,4 +60,23 @@ Las variables TIMER_COUNTER y WAIT_TIME son usadas para un timer implementado co
 
 Las variables IR_HMI1, IR_HMI2, IR_HMI3, IR_HMI4, y IR_HMI5 son usadas como relays internos para la HMI.
 
+<br>
+
+A continuación se explicará cada parte del diagrama Ladder implementado para este proceso.
+
+Paso 1: Inicio del proceso con la variable START.
+
+![image](https://github.com/user-attachments/assets/32196a7e-277d-416d-a377-0a40972d194d)
+
+Paso 2: Se activa el motor si se cumplen las siguientes condiciones: 
+
+* IR1 debe ser TRUE, asegurando que se ha iniciado el proceso.
+* SR debe ser TRUE, el nivel del río debe estar sobre el valor mínimo.
+* S1, S2 o S3 deben ser FALSE, asegurando que falte al menos un surco por llegar al valor para considerar la irrigación completa.
+
+![image](https://github.com/user-attachments/assets/7124f41f-21fe-4006-b1df-8e82fff60d37)
+
+
+
+
 ## HMI
