@@ -1,3 +1,19 @@
+## Diagrama Ladder - Lógica implementada 
+
+La explicación y diagrama de a continuación es sobre la lógica propuesta desde un principio con su respectivo funcionamiento, se tomó está lógica para inspiración de la simulación.
+
+En esta línea se inicia el proceso por lo tanto es el Start, el que prende todo y siempre vamos a tener el stop de primeras sabiendo que se debe estar preparado en caso de parar de emergencia, todos los procesos se paran.
+
+![image](https://github.com/user-attachments/assets/2b20aeff-6b3e-418a-b99d-fc2d95dc756e)
+
+En esta línea se verifica el estado de los sensores para saber sí se debe o no regar agua, tenemos IR1 porque esto representa que el sistema está funcionamiento, en el caso de que el motor reciba señales para llenar no puede hacer nada sin IR1. Se tiene SR, porque hasta que este no cumpla la mínima altura no va a poder sacar agua. Teniendo en cuenta esto, solo se deja regar agua cuando todos los sensores están en el estado _true_. 
+
+Es importante recalcar que SR siempre debe estar _true_ porque siempre debe estar por encima de lo que está en el rio, mientras que con los sensores de los canales para que entre agua no deben estar en estado _falso_ para que les entre agua, porque cuando todos están en _true_ se deja de entrar agua.
+
+![image](https://github.com/user-attachments/assets/e881ea82-aecc-4ced-ae71-dffda526db56)
+
+
+
 ## Diagrama Ladder - Proceso Controlado por Tiempo
 
 Para la implementación del proceso en CODESYS, se requiere controlar el proceso por tiempo, usando timers y counters para cumplir con las especificaciones dadas.
