@@ -13,7 +13,7 @@ START_LAMP | OUTPUT 2 | output | bool | Indicador de luz de   encendido
 ERROR_LAMP | OUTPUT 3 | output | bool | Indicador de luz de   error
 IR1 | OUTPUT 4 | output | bool | Guardar estado 1 -   LOCAL
 IR2 | OUTPUT 5 | output | bool | Guardar estado 2 -   LOCAL
-IR3 | OUTPUT 6 | output | bool | Guardar estado 3 -   LOCAL
+
 
 
 
