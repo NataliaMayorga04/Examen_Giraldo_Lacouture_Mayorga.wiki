@@ -7,3 +7,18 @@ Después se creó un circuito que controla la activación de un servomotor. El s
 2. Diseño del proceso 
 
 ![image](https://github.com/user-attachments/assets/467c8995-ded6-432d-ab33-87cda8a5bfe4)
+
+3. Implementación Ladder en CODESYS
+
+4. Creación de la simulación en CODESYS
+
+5. Implementación Ladder en OpenPLC, con el fin de transferir la lógica al arduino UNO
+
+6. Diseño y construcción de la maqueta 
+
+7. Conexión entre hardware y software 
+
+
+
+
+
