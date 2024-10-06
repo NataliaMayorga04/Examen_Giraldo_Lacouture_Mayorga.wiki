@@ -76,7 +76,29 @@ Paso 2: Se activa el motor si se cumplen las siguientes condiciones:
 
 ![image](https://github.com/user-attachments/assets/7124f41f-21fe-4006-b1df-8e82fff60d37)
 
+Paso 3: Se usa el primer timer para controlar la activación del sensor 1. Cada uno de los timers tiene como condiciones la activación del step anterior, el relay interno IR2 y el sensor del río. Para esta simulación, cada timer durará 5 segundos. Al finalizar los tres timer habrán pasado 15 segundos, que representan los 15 minutos que los operarios estiman se demora el proceso de irrigación.
 
+![image](https://github.com/user-attachments/assets/8b067ee0-490f-4198-b963-7cf3c3ea81df)
 
+Pasos 4 y 5: Uso del segundo y tercer timer. La lógica implementada sigue la misma estructura que la del primer timer.
+
+![image](https://github.com/user-attachments/assets/64fbc55e-6523-42c2-a65f-426143c13185)
+
+Paso 6: Implementación del CTU que lleva la cuenta de los sensores que se han activado. Se sube un valor al contador cada vez que se active S1, S2 o S3 (los cuales se activan con los timers). El contador activa su salida una vez llega hasta 3. Se reinicia el contador cuando se presiona el botón que inicia el proceso o cuando los tres sensores estén activados, lo que simula el fin de la irrigación. Se agrega un timer de 1 segundo que actúe como delay, de forma que el contador logre contar los tres sensores activados antes de ser reseteado por esta condición. Una vez se activa la salida del contador, se apaga el motor y se cierran las compuertas.
+
+![image](https://github.com/user-attachments/assets/6c1ef2a0-609e-4d71-938a-6b32d9227684)
+
+Paso 7: Detención del motor cuando el sensor del río esté desactivado. Es decir, cuando el río esté por debajo del nivel mínimo se cierran las compuertas.
+
+![image](https://github.com/user-attachments/assets/3811a889-e518-47eb-8b59-1cdcdec28829)
+
+Paso 8 y 9: Implementaciones para la HMI
+
+![image](https://github.com/user-attachments/assets/a1a55313-ee19-4a42-9cc7-923fb6898a9f)
+
+Paso 10: Implementación del botón de emergencia, el cual resetea todas las variables del proceso. Cabe resaltar que este botón también se encuentra en la mayoría de los demás pasos para detener todos los procesos.
+
+![image](https://github.com/user-attachments/assets/8b5f19a5-f770-4396-a459-c63a070a7363)
+ 
 
 ## HMI
