@@ -12,6 +12,13 @@ Es importante recalcar que SR siempre debe estar _true_ porque siempre debe esta
 
 ![image](https://github.com/user-attachments/assets/e881ea82-aecc-4ced-ae71-dffda526db56)
 
+Se utiliza un led (START_LAMP) para saber sí el sistema está en funcionamiento.
+
+![image](https://github.com/user-attachments/assets/5e23c04f-86ae-481a-b0b0-8a1adcaa4e48)
+
+Finalmente, cuando STOP está en _true_ se reinician todos los estados por medio del RESET y esto pasa en caso de que se oprima el botón de emergencia.
+
+![image](https://github.com/user-attachments/assets/fa214106-8593-4a4d-b9c6-2d07ad7bce24)
 
 
 ## Diagrama Ladder - Proceso Controlado por Tiempo
