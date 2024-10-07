@@ -10,8 +10,8 @@ START | INPUT 5 | input | bool | Botón de inicio
 STOP | INPUT 6 | input | bool | Botón de   emergencia
 SERVO | OUTPUT 1 | output | bool | Servomotor compuerta   de agua
 START_LAMP | OUTPUT 2 | output | bool | Indicador de luz de   encendido
-IR1 | OUTPUT 4 | output | bool | Guardar estado 1 -   LOCAL
-IR2 | OUTPUT 5 | output | bool | Guardar estado 2 -   LOCAL
+IR1 | OUTPUT 3 | output | bool | Guardar estado 1 -   LOCAL
+IR2 | OUTPUT 4 | output | bool | Guardar estado 2 -   LOCAL
 
 
 ## Variables simulación en OpenPLC
@@ -26,8 +26,8 @@ START | INPUT 5 | input | bool | %IX0.1 | Botón de inicio
 STOP | INPUT 6 | input | bool | %IX0.0 | Botón de   emergencia
 SERVO | OUTPUT 1 | output | bool | %QX0.0 | Servomotor compuerta   de agua
 START_LAMP | OUTPUT 2 | output | bool | %QX0.1 | Indicador de luz de   encendido
-IR1 | OUTPUT 4 | output | bool | NA | Guardar estado 1 -   LOCAL
-IR2 | OUTPUT 5 | output | bool | NA | Guardar estado 2 -   LOCAL
+IR1 | OUTPUT 3 | output | bool | NA | Guardar estado 1 -   LOCAL
+IR2 | OUTPUT 4 | output | bool | NA | Guardar estado 2 -   LOCAL
 
 
 ## Variables simulación en CODESYS
@@ -42,8 +42,8 @@ START | INPUT 5 | input | bool | Botón de inicio
 STOP | INPUT 6 | input | bool | Botón de   emergencia
 SERVO | OUTPUT 1 | output | bool | Servomotor compuerta   de agua
 START_LAMP | OUTPUT 2 | output | bool | Indicador de luz de   encendido
-IR1 | OUTPUT 4 | output | bool | Guardar estado 1 -   LOCAL
-IR2 | OUTPUT 5 | output | bool | Guardar estado 2 -   LOCAL
+IR1 | OUTPUT 3 | output | bool | Guardar estado 1 -   LOCAL
+IR2 | OUTPUT 4 | output | bool | Guardar estado 2 -   LOCAL
 STEP1 | VAR 1 | local var | BOOL | Requerimiento 1 para   iniciar timers que controlan los sensores
 TIMER_S1 | VAR 2 | local var | TON | Timer 1
 TIME_PASSED | VAR 3 | local var | TIME | Tiempo 1 que ha   pasado desde el inicio del timer
