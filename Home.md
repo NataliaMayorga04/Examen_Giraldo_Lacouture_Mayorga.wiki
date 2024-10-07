@@ -2,4 +2,3 @@ Esta Wiki contiene la documentación, incluyendo el proceso de diseño, simulaci
 
 Por: Maria Juliana Giraldo, Maria Lucia Lacouture, Natalia Mayorga
 
-Objetivos ¿?
