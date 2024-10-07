@@ -8,7 +8,7 @@ Al automatizar el proceso, se busca que las compuertas se abran y se cierren una
 
 ## Objetivos
 
-* Automatizar el proceso de riego por surcos mediante el uso de sensores y actuadores, con el fin de mejorar la eficiencia en el uso del agua, reducir el consumo diario de agua aproximadamente en 2,000 litros diarios, lo que representa un 20%, aumentando así aumentar la productividad agrícola.
+* Automatizar el proceso de riego por surcos mediante el uso de sensores y actuadores, con el fin de mejorar la eficiencia en el uso del agua, reducir el consumo diario de agua aproximadamente en 2,000 litros diarios, lo que representa un 20%, aumentando así la productividad agrícola.
 
 * Desarrollar una interfaz HMI que permita a un operador iniciar, monitorear y detener el proceso, visualizando en tiempo real el estado de los sensores y actuadores, utilizando a su vez indicadores luminosos.
 
