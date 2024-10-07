@@ -1,3 +1,5 @@
+JULI LO COMPLETA
+
 ## Variables lógica inicial en CODESYS y OpenPLC
 
 Nombre   Codesys | Nombre Variable | Atributo | Tipo | Descripción
