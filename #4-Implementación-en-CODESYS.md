@@ -126,4 +126,36 @@ Paso 10: Implementación del botón de emergencia, el cual resetea todas las var
 
 ## HMI
 
-MIA LO TERMINA
+La interfaz desarrollada para esta simulación consiste de tres botones, dos LEDS y un diagrama que va representando el proceso una vez comienza. Los botones son:
+* El botón START, el cual inicia el proceso.
+* El botón STOP, el cual actúa como botón de emergencia para detener todos los procesos.
+* El botón SR, el cual actúa como sensor del río. Cuando se presiona este botón, se simula que el río está sobre el nivel mínimo requerido.
+
+Los LEDs son:
+* El LED START LAMP, el cual representa el inicio del proceso.
+* El LED MOTOR, el cual muestra si el motor de las puertas está encendido y las puertas están abiertas, o que el motor se encuentra apagado y las puertas están cerradas.
+
+El diagrama muestra las compuertas a ambos lados del cultivo. Entre las compuertas se encuentran los cultivos con los tres surcos simulados, por los que entrará el agua.
+
+![image](https://github.com/user-attachments/assets/df55fe7e-7077-4321-bd8c-4149f1063477)
+
+Al presionar el botón de START y el boton SR, iniciamos el proceso y simulamos que el río se encuentra en un nivel adecuado para que se abran las compuertas. Podemos visualizar que el tamaño del río aumenta (simulando su nivel adecuado) y que las compuertas se abren para dejar pasar el agua.
+
+![image](https://github.com/user-attachments/assets/34e57549-88b1-4391-87a4-9deb63e49828)
+
+Mientras va pasando el tiempo, los surcos se irán llenando de agua como se visualiza en las siguientes imágenes:
+
+![image](https://github.com/user-attachments/assets/dec9f3b0-79c5-4b50-baa2-f15ffc831cbb)
+
+![image](https://github.com/user-attachments/assets/2aa46c04-533d-457a-86f1-9b662495377d)
+
+![image](https://github.com/user-attachments/assets/089b01f6-eae7-45aa-a92d-3727a5f62284)
+
+Podemos observar que una vez que se realiza el riego a los tres surcos, las compuertas se cierran y el LED del motor de la puerta se apaga, ya que cuando todos los surcos han sido regados las compuertas son cerradas.
+
+Si en cualquier momento del proceso el nivel del río está por debajo del nivel adecuado, el proceso quedará pausado hasta que el nivel del río se estabilice y se pueda continuar con la irrigación.
+
+![image](https://github.com/user-attachments/assets/e2f990bc-da5e-459a-ac03-9ac1d4e0e7cc)
+
+En cualquier momento se puede presionar el botón de STOP para detener y reiniciar todos los procesos.
+
