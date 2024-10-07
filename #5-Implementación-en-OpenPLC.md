@@ -20,7 +20,7 @@ Al presionar el botón de emergencia Stop se resetean las variables de relay, el
 
 ## Asignación de las entradas y salidas para el arduino
 
-JULI
+![image](https://github.com/user-attachments/assets/10b3fb0b-0f39-45d9-8235-84ee34bb018f)
 
 ## Confirmación de la transferencia del código realizada correctamente desde OpenPLC al arduino
 
