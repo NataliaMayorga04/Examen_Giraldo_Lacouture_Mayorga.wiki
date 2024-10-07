@@ -125,3 +125,5 @@ Paso 10: Implementación del botón de emergencia, el cual resetea todas las var
  
 
 ## HMI
+
+MIA LO TERMINA
