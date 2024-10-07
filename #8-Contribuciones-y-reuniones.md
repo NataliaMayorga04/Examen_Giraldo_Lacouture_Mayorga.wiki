@@ -16,5 +16,5 @@ En todas las reuniones estuvieron presentes todas las integrantes del equipo, fu
 
 **5 Octubre de 2024**: Se realiza la maqueta, se continúa con la implementación en OpenPLC en busca de un funcionamiento correcto. 
 
-**6 Octubre de 2024**:
+**6 Octubre de 2024**: Se terminaron detalles de la maqueta, se realizó la grabación del video de verificación de las simulaciones y la lógica, se terminó la conexión del hardware y se terminó de realizar la documentación en la wiki.
 
