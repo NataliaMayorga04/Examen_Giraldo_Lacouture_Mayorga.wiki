@@ -25,9 +25,9 @@ Para la realización de la maqueta se tuvo como guía las indicaciones dadas en 
 Se utilizaron dos refractarias de aluminio, una de estas se utilizó como la base de la maqueta, la segunda refractaria sirvió para darle altura a la maqueta y hacer las divisiones de los surcos. Para pegar el aluminio fue con silicona caliente, en cuanto a la decoración se utilizaron arboles y palos de paleta con el fin de evitar la filtración de agua. El rio se simula con un vaso de agua, de allí saldrá el agua para la refractaria.
 
 
-6. Conexión entre hardware y software
+### 6. Conexión entre hardware y software
 
-Por último, teniendo la maqueta realizada y la lógica funcionando correctamente se utilizo una protobard, jumpers macho-macho, resistencias de 330Ω
+Por último, teniendo la maqueta realizada y la lógica funcionando correctamente se utilizo una protoboard, jumpers macho-macho, resistencias de 330Ω, leds, sensor de nivel de agua para arduino, un switch para simular los botones de start y stop. Además se soldaron los cables de los sensores de agua a la protoboard para que tuvieran el largo adecuado 
 
 
 
