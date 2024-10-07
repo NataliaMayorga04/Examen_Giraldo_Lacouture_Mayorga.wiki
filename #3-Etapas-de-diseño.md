@@ -6,7 +6,7 @@ Después se creó un circuito que controla la activación de un servomotor. El s
 
 ### 2. Implementación Ladder en CODESYS
 
-Teniendo en cuenta el planteamiento del proceso en CODESYS se implementó el diagrama Ladder, con los respectivos contactos y bobinas, tal como se muestra en la sección de la wiki 
+Teniendo en cuenta el planteamiento del proceso en CODESYS se implementó el diagrama Ladder, con los respectivos contactos y bobinas, tal como se muestra en la sección de la wiki _#5 Implementación en CODESYS_, en la sección 
 
 3. Creación de la simulación en CODESYS
 
