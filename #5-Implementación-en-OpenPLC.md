@@ -1,9 +1,8 @@
 ## Diagrama Ladder
 
-El diagrama se basa en la lógica inicial propuesta 
-![image](https://github.com/user-attachments/assets/4dc1cfc8-473d-4a91-b144-aca7bb8fc787)
+El diagrama se basa en la lógica inicial propuesta.
 
-## Tabla de las variables con su respectiva clase, tipo y ubicación
+![image](https://github.com/user-attachments/assets/4dc1cfc8-473d-4a91-b144-aca7bb8fc787)
 
 ## Verificación de la simulación funcionando
 
@@ -21,4 +20,8 @@ Al presionar el botón de emergencia Stop se resetean las variables de relay, el
 
 ## Asignación de las entradas y salidas para el arduino
 
+JULI
+
 ## Confirmación de la transferencia del código realizada correctamente desde OpenPLC al arduino
+
+MIA
