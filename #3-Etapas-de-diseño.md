@@ -27,7 +27,7 @@ Se utilizaron dos refractarias de aluminio, una de estas se utilizó como la bas
 
 ### 6. Conexión entre hardware y software
 
-Por último, teniendo la maqueta realizada y la lógica funcionando correctamente se utilizo una protoboard, jumpers macho-macho, resistencias de 330Ω, leds, sensor de nivel de agua para arduino, un switch para simular los botones de start y stop. Además se soldaron los cables de los sensores de agua a la protoboard para que tuvieran el largo adecuado 
+Por último, teniendo la maqueta realizada y la lógica funcionando correctamente se utilizo una protoboard, un arduino uno, jumpers macho-macho, resistencias de 330Ω, leds, sensor de nivel de agua para arduino, un switch para simular los botones de start y stop. Además se soldaron los cables de los sensores de agua a la protoboard para que tuvieran el largo adecuado 
 
 
 
