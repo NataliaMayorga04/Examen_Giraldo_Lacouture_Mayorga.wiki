@@ -24,4 +24,4 @@ JULI
 
 ## Confirmación de la transferencia del código realizada correctamente desde OpenPLC al arduino
 
-MIA
+![image](https://github.com/user-attachments/assets/98828115-59cd-4f9d-aedf-3ee89e95bff5)
